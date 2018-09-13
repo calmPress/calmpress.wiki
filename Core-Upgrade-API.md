@@ -1,0 +1,22 @@
+Core upgrade information is retrieved from the URL https://api.calmpress.org/core/version-check/{protocol version} via a POST request.
+
+The response will contain all the available versions in JSON format. The versions will include stable versions of major or patch releases, and the current development versions from the development branches.
+
+The format of the response is a JSON which have a versions field which contains an array of versions indexed by its version name, each of which contains
+* min_php   => Minimal PHP version needed to run the version.
+* min_mysql => Minimal MySQL version needed to run the version. The version number are expressed as MySQL version numbers and it is the client's responsibility to deduce the relevant MariaDB version numbers if needed.
+
+For example 
+
+{
+  versions:[
+    '0.9.9-dev': {
+                'min_php': '5.2',
+                'min_mysql': '5.5',
+             }
+    '0.9.9': {
+                'min_php': '5.2',
+                'min_mysql': '5.5',
+             }
+           ]
+}
