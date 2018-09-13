@@ -8,7 +8,7 @@ The format of the response is a JSON which have a versions field which contains 
 
 For example 
 
-{
+'{
   versions:[
     '0.9.9-dev': {
                 'min_php': '5.2',
@@ -19,4 +19,4 @@ For example
                 'min_mysql': '5.5',
              }
            ]
-}
+}'
