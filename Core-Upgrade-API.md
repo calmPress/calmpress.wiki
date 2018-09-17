@@ -8,15 +8,9 @@ The format of the response is a JSON which have a versions field which contains 
 
 For example 
 
-`{
-  versions:[
-    '0.9.9-dev': {
-                'min_php': '5.2',
-                'min_mysql': '5.5',
-             }
-    '0.9.9': {
-                'min_php': '5.2',
-                'min_mysql': '5.5',
-             }
-           ]
-}`
+`[
+  { "version" : "0.9.9-dev", "full" : "https://downloads.calmpress.org/0.9.9-dev/full.zip", "core" : "https://downloads.calmpress.org/0.9.9-dev/core.zip", "min_php" : "5.2", "min_mysql" : "5.0"},
+  { "version" : "0.9.9-beta", "full" : "https://downloads.calmpress.org/0.9.9-dev/full.zip", "core" : "https://downloads.calmpress.org/0.9.9-dev/core.zip", "min_php" : "5.2", "min_mysql" : "5.0"},
+  { "version" : "0.9.9-rc", "full" : "https://downloads.calmpress.org/0.9.9-dev/full.zip", "core" : "https://downloads.calmpress.org/0.9.9-dev/core.zip", "min_php" : "5.2", "min_mysql" : "5.0"}
+]
+`
